@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Replace banner.png with your custom banner image filename (e.g., banner.png or banner.jpg) once uploaded to this repo -->
-<img src="./banner.png" alt="Patel Het — Data Science, Machine Learning, Local GenAI" width="100%" />
+<img src="./banner.jpg" alt="Het Patel — Data Science, Machine Learning, Applied AI" width="100%" />
 
 # Patel Het
 
@@ -19,7 +18,7 @@
 
 ## About
 
-Final-year student based in Ahmedabad, India. I build end-to-end machine learning pipelines, explainable analytics apps, and local LLM backends using **Python, Scikit-learn, XGBoost, LangChain, and FastAPI**. I am actively seeking **Data Science and Machine Learning internships** where I can ship reliable models and turn data into clear decisions.
+Final-year AI & Data Science student with hands-on experience in Python, SQL, machine learning, and Power BI, demonstrated through projects in explainable churn prediction, risk-based investment recommendation, fraud analytics, and agentic AI using local LLMs. Seeking a Data Science internship to leverage technical expertise and analytical skills in developing impactful, data-driven solutions to real-world challenges.
 
 ## Proof, not promises
 
@@ -32,6 +31,7 @@ Final-year student based in Ahmedabad, India. I build end-to-end machine learnin
 | FRAUDGUARD | Financial fraud detection Power BI dashboard on 6.36M PaySim1 transactions (team project) | Power BI, DAX, Power Query |
 
 - **1st Runner-Up**, Hackathon (certified)
+- Co-author, *"Engineered Futures: AI-Driven Career Guidance Platform"*, IJRASET
 
 ## Core stack
 
@@ -61,6 +61,6 @@ Final-year student based in Ahmedabad, India. I build end-to-end machine learnin
 
 <div align="center">
 
-**Analyze • Model • Ship**
+**Think in data. Build with intelligence.**
 
 </div>
