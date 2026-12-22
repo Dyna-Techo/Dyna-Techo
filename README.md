@@ -6,7 +6,7 @@
 
 ### Data Science • Machine Learning • Local GenAI
 
-**I build explainable ML models, local AI backends, and decision-ready analytics.**
+**I don't just train models. I put them to work.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Het_Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/het-patel-2bb6b62a1/)
 ![Ahmedabad](https://img.shields.io/badge/Ahmedabad-India-6C3CE9?style=for-the-badge&logo=googlemaps&logoColor=white)
